@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Instituição Exemplo — Voluntariado</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Instituição Exemplo</h1>
+      </div>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="sobre" aria-labelledby="missao-title">
+        <h2 id="missao-title">Nossa Missão</h2>
+        <p>
+          A Instituição Exemplo trabalha para promover o bem-estar e o desenvolvimento
+          comunitário por meio de projetos sociais, educação e apoio direto às
+          famílias em situação de vulnerabilidade.
+        </p>
+        <figure>
+          <img src="https://via.placeholder.com/600x300.png?text=Imagem+da+Miss%C3%A3o" alt="Voluntários trabalhando em um projeto comunitário" width="600" height="300">
+          <figcaption>Voluntários em ação durante um projeto comunitário.</figcaption>
+        </figure>
+      </section>
+
+      <section id="cadastro" aria-labelledby="cadastro-title">
+        <h2 id="cadastro-title">Cadastre-se como Voluntário</h2>
+        <form action="#" method="post" aria-describedby="form-desc">
+          <p id="form-desc">Preencha os campos abaixo para se candidatar como voluntário. Entraremos em contato por e-mail.</p>
+
+          <div>
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+
+          <div>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div>
+            <label for="motivo">Por que quer ser voluntário?</label>
+            <textarea id="motivo" name="motivo" rows="5" required></textarea>
+          </div>
+
+          <div>
+            <button type="submit">Enviar cadastro</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Instituição Exemplo. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
